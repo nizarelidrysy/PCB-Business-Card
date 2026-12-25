@@ -2,6 +2,7 @@
 
 ![rendering of the front side of the PCB](front-side-rendering.png)
 ![rendering of the front side of the PCB](back-side-rendering.png)
+![Closeup on the PCBs](Closeup.jpeg) ![Closeup on the PCBs](Closeup2.jpeg)
 
 This repository contains an open hardware business card running open source
 software.
@@ -10,7 +11,7 @@ software.
 
 ### Hardware
 
-Using KiCad, add Silkscreen details such as your name. E.g. I added my contact
+Using KiCad, add Silkscreen details such as our name. E.g. I added my contact
 details and word cloud of my skills on the back of the PCB. Using the PCB Way
 fabrication plugin of KiCAD, you can export the production files to directly
 order the PCBs.
